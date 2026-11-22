@@ -1,7 +1,7 @@
 {
-  "works": 144,
-  "totalMinutes": 23802,
-  "sinceYear": 2017,
+  "works": 164,
+  "totalMinutes": 25805,
+  "sinceYear": 1970,
   "years": [
     {
       "year": 2026,
@@ -22,6 +22,7 @@
         "Ashes of Time",
         "Atonement",
         "Batman Begins",
+        "Becoming Jane",
         "Before Midnight",
         "Before Sunrise",
         "Before Sunset",
@@ -36,9 +37,11 @@
         "Comrades, Almost a Love Story",
         "Days of Being Wild",
         "Decision to Leave",
+        "Dial M for Murder",
         "Doctor Strange",
         "Dunkirk",
         "Eat Drink Man Woman",
+        "Emma.",
         "Fallen Angels",
         "Family Guy",
         "Far from the Madding Crowd",
@@ -51,6 +54,7 @@
         "Gone with the Wind",
         "Guardians of the Galaxy",
         "Hacksaw Ridge",
+        "Hail the Judge",
         "Hamilton",
         "Happy Together",
         "He's a Woman, She's a Man",
@@ -59,12 +63,15 @@
         "Hill of No Return",
         "History of the Sky",
         "How to Steal a Million",
+        "I Am Sam",
         "I Know Who You Are",
         "In the Mood for Love",
         "Ip Man",
         "Ip Man 2",
         "Joker",
         "Joker: Folie à Deux",
+        "Kill Bill: Vol. 1",
+        "Kill Bill: Vol. 2",
         "Kingsman: The Secret Service",
         "Knives Out",
         "La La Land",
@@ -87,8 +94,10 @@
         "Platform",
         "Portrait of a Lady on Fire",
         "Pride & Prejudice",
+        "Rear Window",
         "Return to Dust",
         "Royal Tramp",
+        "Royal Tramp 2",
         "Rurouni Kenshin: The Beginning",
         "Sabrina",
         "Se7en",
@@ -134,6 +143,7 @@
         "Tokyo Story",
         "Two Men in Town",
         "Wait Until Dark",
+        "WALL·E",
         "War and Peace",
         "War and Peace",
         "We Made a Beautiful Bouquet",
@@ -171,7 +181,22 @@
       "titles": [
         "Wolf Warrior 2"
       ]
+    },
+    {
+      "year": 1970,
+      "titles": [
+        "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+        "Demon Slayer: Kimetsu no Yaiba - Asakusa Arc",
+        "Demon Slayer: Kimetsu no Yaiba - Sibling's Bond",
+        "Demon Slayer: Kimetsu no Yaiba - Tsuzumi Mansion Arc",
+        "Demon Slayer: Kimetsu no Yaiba -To the Hashira Training-",
+        "Demon Slayer: Kimetsu no Yaiba -To the Swordsmith Village-",
+        "Demon Slayer: Kimetsu no Yaiba Mt. Natagumo Arc",
+        "The Godfather",
+        "The Godfather: Part II",
+        "The Godfather: Part III"
+      ]
     }
   ],
-  "updatedAt": "2026-11-20T01:23:48.628Z"
+  "updatedAt": "2026-11-22T11:23:09.902Z"
 }
